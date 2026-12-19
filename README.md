@@ -166,18 +166,17 @@ For vanilla BoT-SORT set both to `0.0`. ByteTrack, OC-SORT and Deep OC-SORT use 
 If you use CacaoMOT in your research, please cite: 
 
 ```bibtex
-@dataset{saeteros2026cacaomot,
-  author    = {Saeteros, Juan and
-               Arévalo Ronquillo, Nick Joel and
-               Estrada Santana, Michael Bryan and
-               Vintimilla, Boris and
-               Romero, Dennis},
-  title     = {{CacaoMOT: A Paired Synthetic-Real Multi-Object Tracking
-                Dataset for Cocoa Pods}},
-  year      = {2026},
-  publisher = {Zenodo},
-  doi       = {10.5281/zenodo.23201170},
-  url       = {https://doi.org/10.5281/zenodo.23201170}
+@inproceedings{saeteros2027cocoamot,
+  author    = {Saeteros, Juan and Ar{\'e}valo, Nick J. and Estrada, Michael and
+               Vintimilla, Boris and Medeiros, Henry},
+  title     = {{CocoaMOT: A Synthetic-Real Benchmark for Tracking Static Fruit
+                from a Moving Camera}},
+  booktitle = {Proceedings of the 22nd International Joint Conference on Computer
+               Vision, Imaging and Computer Graphics Theory and Applications
+               (VISIGRAPP 2027) -- VISAPP},
+  publisher = {SciTePress},
+  year      = {2027},
+  note      = {To appear}
 }
 ```
 
