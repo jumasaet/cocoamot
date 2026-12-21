@@ -20,7 +20,7 @@ No tracking / TrackEval is run here — this is warp accuracy only.
 
 Example:
     python tools/warp_eval.py \\
-        --seqs data/synthetic/seq_0001 data/real/seq_0007 \\
+        --seqs data/synthetic/seq_0001 data/real/verified/seq_0007 \\
         --methods sparseOptFlow_nomask sparseOptFlow loftr disk_lightglue xfeat \\
         --out warp_eval
 """

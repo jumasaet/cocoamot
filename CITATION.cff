@@ -1,0 +1,75 @@
+cff-version: 1.2.0
+message: "If you use CocoaMOT in your research, please cite the paper (preferred citation) and the dataset."
+title: "CocoaMOT: A Synthetic-Real Benchmark for Tracking Static Fruit from a Moving Camera"
+type: software
+version: 1.0.0
+repository-code: "https://github.com/jumasaet/cocoamot"
+authors:
+  - family-names: Saeteros
+    given-names: Juan
+  - family-names: Arévalo
+    given-names: Nick J.
+  - family-names: Estrada
+    given-names: Michael
+  - family-names: Vintimilla
+    given-names: Boris X.
+  - family-names: Romero
+    given-names: Dennis
+  - family-names: Medeiros
+    given-names: Henry
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23201170
+    description: "CocoaMOT dataset on Zenodo (concept DOI, all versions)"
+keywords:
+  - multi-object tracking
+  - benchmark dataset
+  - synthetic data
+  - agricultural robotics
+  - fruit counting
+  - camera ego-motion
+preferred-citation:
+  type: conference-paper
+  title: "CocoaMOT: A Synthetic-Real Benchmark for Tracking Static Fruit from a Moving Camera"
+  authors:
+    - family-names: Saeteros
+      given-names: Juan
+    - family-names: Arévalo
+      given-names: Nick J.
+    - family-names: Estrada
+      given-names: Michael
+    - family-names: Vintimilla
+      given-names: Boris X.
+    - family-names: Romero
+      given-names: Dennis
+    - family-names: Medeiros
+      given-names: Henry
+  collection-title: "Proceedings of the International Joint Conference on Computer Vision, Imaging and Computer Graphics Theory and Applications (VISIGRAPP 2027) -- VISAPP"
+  conference:
+    name: "VISAPP 2027"
+  publisher:
+    name: SciTePress
+  year: 2027
+  notes: "To appear"
+references:
+  - type: data
+    title: "CocoaMOT: A Synthetic-Real Multi-Object Tracking Dataset for Cocoa Pods"
+    authors:
+      - family-names: Saeteros
+        given-names: Juan
+      - family-names: Arévalo
+        given-names: Nick J.
+      - family-names: Estrada
+        given-names: Michael
+      - family-names: Vintimilla
+        given-names: Boris X.
+      - family-names: Romero
+        given-names: Dennis
+      - family-names: Medeiros
+        given-names: Henry
+    publisher:
+      name: Zenodo
+    year: 2026
+    doi: 10.5281/zenodo.23201170
+    url: "https://doi.org/10.5281/zenodo.23201170"
+    license: CC-BY-4.0

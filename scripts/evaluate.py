@@ -3,7 +3,7 @@
 
 Each --entry names one result folder explicitly (no hidden folder mapping):
 
-    python scripts/evaluate.py --gt_root data/real --seqs seq_0001,seq_0006 \\
+    python scripts/evaluate.py --gt_root data/real/verified --seqs seq_0001,seq_0006 \\
         --entry botsort:base=outputs/main/real/tracks/botsort \\
         --entry botsort:emts=outputs/main/real/default/emts/botsort \\
         --out_csv outputs/eval/metrics.csv

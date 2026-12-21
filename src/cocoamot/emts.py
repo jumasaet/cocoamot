@@ -9,7 +9,7 @@ Usage:
     # one results file
     python -m cocoamot.emts --input_txt res.txt --img_dir seq/img1 --output_txt out.txt
     # every res_* folder (not already stitched) of every sequence of a dataset (writes <seq>/res_<trk>_stit/)
-    python -m cocoamot.emts --batch --dataset data/real
+    python -m cocoamot.emts --batch --dataset data/real/verified
 """
 
 from __future__ import annotations

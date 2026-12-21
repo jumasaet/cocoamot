@@ -1,16 +1,21 @@
 # Third-party baselines and data
 
-## AGT (external tracker)
+## FloraTracktor+ (external tracker, `agt`)
 
-AGT is not part of this repository; its outputs are consumed as files.
+FloraTracktor+ (B. Hernandez and H. Medeiros, "Multi-Object Tracking in Agricultural Applications using a Vision
+Transformer for Spatial Association", *Computers and Electronics in Agriculture*, 226:109379, 2024) is the fifth
+tracker of the paper. It is not part of this repository; its outputs are consumed as files. In the code, configs and
+output folders it is called `agt`.
 
-1. Get AGT: TODO repository URL and commit.
-2. Run it on the CocoaMOT detections with the settings used in the paper:
-   - CocoaMOT-real: confidence threshold **0.05**, max track age **30** (verified: these outputs reproduce the
-     paper's AGT rows bit-for-bit; other runs at conf 0.1–0.5 / age 5–30 were exploratory).
-   - CocoaMOT-synthetic: TODO (conf / age of the evaluated run).
-3. AGT writes `seq001.txt, seq006.txt, ...`. Rename them to the dataset sequence names and place them where the
-   experiment runner expects external trackers:
+1. Get FloraTracktor+ from [https://github.com/Computer-Vision-and-Robotic-Perception/ag-tracking](https://github.com/Computer-Vision-and-Robotic-Perception/ag-tracking)
+   (the exact commit used for the paper was not recorded).
+2. Run it on the CocoaMOT detections. On both halves (synthetic and real) the paper uses the repository's default
+   configuration, except for a confidence threshold of **0.05** and a max track age of **30**.
+   The real-half outputs of Table 2 (Base and +EMTS) are released in
+   [`results/tracker_outputs/real/agt/`](../results/tracker_outputs/real/agt/) and
+   [`results/tracker_outputs/real/agt_stit/`](../results/tracker_outputs/real/agt_stit/).
+3. FloraTracktor+ writes `seq001.txt, seq006.txt, ...`. Rename them to the dataset sequence names and place them
+   where the experiment runner expects external trackers:
 
    ```bash
    # e.g. for experiment "main", dataset "real"
@@ -20,12 +25,13 @@ AGT is not part of this repository; its outputs are consumed as files.
 
 `run_experiment.py` stops with an explicit error if an `external_trackers` entry has no result files.
 
-## AppleMOTS
+## AppleMOTS (optional, not used in the paper)
 
-Public dataset, not redistributed here.
+AppleMOTS (S. De Jong et al., "APPLE MOTS: Detection, segmentation and tracking of homogeneous objects using
+MOTS", *IEEE Robotics and Automation Letters*, 7(4), 2022) is **not used in the paper**.
+`configs/experiments/main.yaml` can still evaluate it as an extra dataset. It is **not redistributed** here or in
+the CocoaMOT Zenodo record, and must be obtained from its original authors, under their terms.
 
-1. Download AppleMOTS: TODO URL (and license).
-2. Sequences used: testing split `0006, 0007, 0008, 0010, 0011, 0012`.
-3. Arrange them as `data/applemot/<seq>/{img1/, gt/gt.txt, det/det.txt, seqinfo.ini}` (MOTChallenge layout,
-   see the main README). The `gt.txt` / `det.txt` used in the paper are distributed with our data release:
-   TODO confirm how det.txt was produced (detector / weights).
+1. Sequences used by `main.yaml`: testing split `0006, 0007, 0008, 0010, 0011, 0012`.
+2. Arrange them as `data/applemot/<seq>/{img1/, gt/gt.txt, det/det.txt, seqinfo.ini}` (MOTChallenge layout,
+   see the main README). You have to provide `gt.txt` and `det.txt` yourself.

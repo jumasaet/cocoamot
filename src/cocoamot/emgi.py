@@ -17,7 +17,7 @@ Usage:
     # one results file
     python -m cocoamot.emgi --input_txt res.txt --img_dir seq/img1 --output_txt out.txt --max_gap 8 --no_mask
     # every res_* folder of every sequence of a dataset (writes <seq>/emgi_<tracker>_<mode>_<gmc>_<gap>/)
-    python -m cocoamot.emgi --batch --dataset data/real --max_gap 8 --no_mask
+    python -m cocoamot.emgi --batch --dataset data/real/verified --max_gap 8 --no_mask
 """
 
 from __future__ import annotations

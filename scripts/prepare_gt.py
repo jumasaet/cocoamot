@@ -2,7 +2,7 @@
 """Ground-truth preparation (never modifies its input).
 
     # CVAT "video" XML -> MOT gt.txt (real sequences)
-    python scripts/prepare_gt.py cvat --xml annotations_final.xml --gt_out data/real/seq_0006/gt/gt.txt
+    python scripts/prepare_gt.py cvat --xml annotations_final.xml --gt_out data/real/verified/seq_0006/gt/gt.txt
 
     # a stricter synthetic evaluation GT: ignore boxes < 5% of the frame or > 60% occluded
     # (the released gt/gt.txt uses --min_wh 0.02 --max_occ 0.8)

@@ -1,0 +1,6 @@
+tracker,n_merges,pct_correct,pct_incorrect,pct_undetermined,a_base,a_emts,b_base,b_emts,gt_ids_total,n_correct,n_incorrect,n_undetermined,base_ids,emts_ids,base_ids_no_gt,majority_ties
+ByteTrack,304,60.2,14.14,25.66,153,126,84,105,638,183,43,78,1005,701,221,3
+OC-SORT,257,59.14,13.62,27.24,146,125,89,109,638,152,35,70,951,694,217,4
+DeepOC-SORT,256,60.94,15.62,23.44,143,121,83,105,638,156,40,60,913,657,195,3
+BoT-SORT,150,54.0,11.33,34.67,133,123,115,126,638,81,17,52,942,792,241,9
+FloraTracktor+,447,45.19,10.74,44.07,198,178,247,251,638,202,48,197,1783,1336,736,24

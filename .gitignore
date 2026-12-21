@@ -17,3 +17,9 @@ dist/
 .vscode/
 .idea/
 .claude/
+# local working files, not published (ground_truth_full goes to Zenodo, not to git)
+data/README.bak
+data/README.html
+data/stadistics/
+data/ground_truth_full/
+data/ground_truth_full.zip

@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """Run a YOLO detector over MOT sequences and write <seq>/det/det.txt (or --out_root/<seq>/det.txt).
 
-    python scripts/detect.py --model weights/real_yolo12m/best.pt --dataset data/real --seqs seq_0006
+    python scripts/detect.py --model weights/real_yolo12m/best.pt --dataset data/real/verified --seqs seq_0006
 """
 
 import argparse

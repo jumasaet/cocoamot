@@ -4,7 +4,7 @@
 Every tracker consumes the same detections, so the comparison isolates association and motion. Output:
 <seq>/res_<tracker>/<seq>.txt, or <out_root>/<tracker>/<seq>.txt with --out_root.
 
-    python scripts/track.py --dataset data/real --trackers botsort,bytetrack --seqs seq_0006
+    python scripts/track.py --dataset data/real/verified --trackers botsort,bytetrack --seqs seq_0006
 """
 
 import argparse
